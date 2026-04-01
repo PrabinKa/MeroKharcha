@@ -1,14 +1,13 @@
 import "./global.css";
-import {Text, View } from 'react-native';
+import { SafeAreaProvider } from "react-native-safe-area-context";
+import RootNavigator from "./src/navigation/root_nav/RootNavigator";
 
 function App() {
 
   return (
-    <View className="flex-1 items-center bg-white">
-      <Text className="text-xl font-bold text-red-900">
-        Welcome to Nativewind!
-      </Text>
-    </View>
+    <SafeAreaProvider>
+      <RootNavigator/>
+    </SafeAreaProvider>
   );
 }
 
