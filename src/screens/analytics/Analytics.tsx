@@ -1,12 +1,13 @@
 import React from 'react'
 import { StyleSheet, Text, View } from 'react-native'
+import { SafeScreenWrapper } from '../../components'
 
 
 const Analytics = () => {
   return (
-    <View>
+    <SafeScreenWrapper>
       <Text>Analytics</Text>
-    </View>
+    </SafeScreenWrapper>
   )
 }
 

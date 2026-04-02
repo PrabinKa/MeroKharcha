@@ -9,6 +9,7 @@ import ExpenseList from '../../screens/expense_list/ExpenseList';
 import Analytics from '../../screens/analytics/Analytics';
 import Settings from '../../screens/settings/Settings';
 import { colors } from '../../theme/colors';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 type TabParamList = {
     Dashboard: undefined;
@@ -20,6 +21,8 @@ type TabParamList = {
 const Tab = createBottomTabNavigator<TabParamList>();
 
 const BottomTabNavigator = () => {
+  const insets = useSafeAreaInsets();
+
   return (
     <Tab.Navigator
       screenOptions={({
@@ -29,7 +32,8 @@ const BottomTabNavigator = () => {
       }) => ({
         headerShown: false,
         tabBarStyle: {
-          backgroundColor: colors.primary['50']
+          backgroundColor: colors.primary['50'],
+          height: insets.bottom + 60,
         },
         tabBarIcon: ({
           focused,

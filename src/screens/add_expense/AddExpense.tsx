@@ -1,12 +1,13 @@
 import React from 'react'
 import { StyleSheet, Text, View } from 'react-native'
+import { SafeScreenWrapper } from '../../components'
 
 
 const AddExpense = () => {
   return (
-    <View>
+    <SafeScreenWrapper>
       <Text>AddExpense</Text>
-    </View>
+    </SafeScreenWrapper>
   )
 }
 

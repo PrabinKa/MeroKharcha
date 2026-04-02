@@ -1,12 +1,14 @@
 import React from 'react'
 import { StyleSheet, Text, View } from 'react-native'
+import { SafeScreenWrapper } from '../../components'
+import { colors } from '../../theme/colors'
 
 
 const Dashboard = () => {
   return (
-    <View>
+    <SafeScreenWrapper>
       <Text>Dashboard</Text>
-    </View>
+    </SafeScreenWrapper>
   )
 }
 

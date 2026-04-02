@@ -1,8 +1,10 @@
 export const colors = {
   primary: {
     50:  "#eff6ff",
+    200: "#c7d2fe",
     500: "#3b82f6",
     600: "#2563eb",
+    800: "#2c4ea3",
     900: "#1e3a8a",
   },
   neutral: {
